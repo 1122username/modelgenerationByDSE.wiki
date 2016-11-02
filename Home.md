@@ -29,9 +29,7 @@ Minden mérést ötször végeztem el, különböző méretű generált modellek
 
 Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumban mérve. A - jel jelentése, hogy a mérés nem futott le az általunk megadott 3 perces időkereten belül. 
 
-|                                                                                                                                         | 
-|-----------------------------------------------------------------------------------------------------------------------------------------| 
-| ,Generált modell mérete,,,,,,,,                                                                                                         | 
+|                                                                                                                                         
 | ,10,20,30,60,100,500,1000,4000,6000                                                                                                     | 
 | Komponens alapú növesztés 1,31381503736,1924618208,571853470,-,-,-,-,-,-                                                                | 
 | Komponens alapú növesztés 2,3027866892,742956264,508333870,-,-,-,-,-,-                                                                  | 
