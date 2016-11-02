@@ -27,7 +27,7 @@ A megoldások maradék részét a két régióba tartozó két szegmensből és 
 A méréseket végző számítógépben Intel(R) Core(TM) i5-6200 CPU @ 2.30GHz processzor van. A méréseket a nyílt forráskódú eclipse szoftverkeretrendszerben végeztem. Az eclipse indításakor (64 bites gép és eclipse) 4GB memóriát használtam. 
 Minden mérést ötször végeztem el, különböző méretű generált modelleken. A legnagyobb sikeresen generált modell több, mint 4000 elemet tartalmaz.
 
-Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumban mérve. A - jel jelentése, hogy a mérés nem futott le az általunk megadott 3 perces időkereten belül. 
+Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanoszekundumban mérve. A - jel jelentése, hogy a mérés nem futott le az általunk megadott 3 perces időkereten belül. 
 
 |                                                  |                        |             |             |             |           |            |            |             |             |                                                                                                                                 
 |-----------------------------------------------|---------------|-------------|-------------|-------------|-----------|------------|---------|---------|---------| 
