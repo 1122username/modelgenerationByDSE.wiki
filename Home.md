@@ -30,8 +30,7 @@ Minden mérést ötször végeztem el, különböző méretű generált modellek
 Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumban mérve. A - jel jelentése, hogy a mérés nem futott le az általunk megadott 3 perces időkereten belül. 
 
                                                                                                                                       
-|                                                  |                        |             |             |             |           |            |            |             |             | 
-|--------------------------------------------------|---------------|-------------|-------------|-------------|-----------|------------|------------|-------------|---------| 
+|-----------------------------------------------|---------------|-------------|-------------|-------------|-----------|------------|---------|---------|---------| 
 |                                                  | 10                     | 20          | 30          | 60          | 100       | 500        | 1000       | 4000        | 6000        | 
 | Komponens alapú növesztés 1                      | 31381503736            | 1924618208  | 571853470   | -           | -         | -          | -          | -           | -           | 
 | Komponens alapú növesztés 2                      | 3027866892             | 742956264   | 508333870   | -           | -         | -          | -          | -           | -           | 
@@ -53,16 +52,16 @@ Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumba
 | Generatív nyelvtannal 3                          | 304263810              | 7960016196  | 1.16556E+11 | -           | -         | -          | -          | -           | -           | 
 | Generatív nyelvtannal 4                          | 220475401              | 11398811477 | 59419634953 | -           | -         | -          | -          | -           | -           | 
 | Generatív nyelvtannal 5                          | 312505734              | 11891223420 | 56249714453 | -           | -         | -          | -          | -           | -           | 
-|  Generatív nyelvtan helyettesít? objektumokkal 1 | 721317001              | 447232617   | 511797978   | 2412122629  | 226509324 | 2449181632 | 5190798162 | 1053298329  | -           | 
-|  Generatív nyelvtan helyettesít? objektumokkal 2 | 336240357              | 519293235   | 560763546   | 201123500   | 369531464 | 1107223939 | 2904941186 | 1243682712  | -           | 
-|  Generatív nyelvtan helyettesít? objektumokkal 3 | 419717299              | 471628148   | 738743782   | 739367995   | 890204966 | 1257917977 | 2885324325 | 1189614532  | -           | 
-|  Generatív nyelvtan helyettesít? objektumokkal 4 | 338803345              | 494492371   | 535294522   | 141653821   | 936273039 | 868305438  | 4825444619 | 2576287321  | -           | 
-|  Generatív nyelvtan helyettesít? objektumokkal 5 | 338819985              | 502962562   | 512755845   | 194987603   | 271951903 | 885544912  | 2926585995 | 1032874932  | -           | 
-| Széls? pontokon keresztüli modellnövesztés       | 114688049              | 1648968811  | 6002477654  | -           | -         | -          | -          | -           | -           | 
-| Széls? pontokon keresztüli modellnövesztés       | 125647840              | 869464264   | 3196366164  | -           | -         | -          | -          | -           | -           | 
-| Széls? pontokon keresztüli modellnövesztés       | 124600800              | 871001545   | 2708144516  | -           | -         | -          | -          | -           | -           | 
-| Széls? pontokon keresztüli modellnövesztés       | 127389495              | 650868331   | 2721714228  | -           | -         | -          | -          | -           | -           | 
-| Széls? pontokon keresztüli modellnövesztés       | 174259275              | 676739275   | 2295700606  | -           | -         | -          | -          | -           | -           | 
+|  Generatív nyelvtan helyettesítő objektumokkal 1 | 721317001              | 447232617   | 511797978   | 2412122629  | 226509324 | 2449181632 | 5190798162 | 1053298329  | -           | 
+|  Generatív nyelvtan helyettesítő objektumokkal 2 | 336240357              | 519293235   | 560763546   | 201123500   | 369531464 | 1107223939 | 2904941186 | 1243682712  | -           | 
+|  Generatív nyelvtan helyettesítő objektumokkal 3 | 419717299              | 471628148   | 738743782   | 739367995   | 890204966 | 1257917977 | 2885324325 | 1189614532  | -           | 
+|  Generatív nyelvtan helyettesítő objektumokkal 4 | 338803345              | 494492371   | 535294522   | 141653821   | 936273039 | 868305438  | 4825444619 | 2576287321  | -           | 
+|  Generatív nyelvtan helyettesítő objektumokkal 5 | 338819985              | 502962562   | 512755845   | 194987603   | 271951903 | 885544912  | 2926585995 | 1032874932  | -           | 
+| Szélső pontokon keresztüli modellnövesztés       | 114688049              | 1648968811  | 6002477654  | -           | -         | -          | -          | -           | -           | 
+| Szélső pontokon keresztüli modellnövesztés       | 125647840              | 869464264   | 3196366164  | -           | -         | -          | -          | -           | -           | 
+| Szélső pontokon keresztüli modellnövesztés       | 124600800              | 871001545   | 2708144516  | -           | -         | -          | -          | -           | -           | 
+| Szélső pontokon keresztüli modellnövesztés       | 127389495              | 650868331   | 2721714228  | -           | -         | -          | -          | -           | -           | 
+| Szélső pontokon keresztüli modellnövesztés       | 174259275              | 676739275   | 2295700606  | -           | -         | -          | -          | -           | -           | 
 
 
 A generált modellek az alábbi linkeken érhetőek el (gml és .railway file-ként). Míg a mérési eredményeket az alábbi táblázatban láthatóak: 
