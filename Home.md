@@ -78,14 +78,14 @@ A helyes modellnövesztés során figyelembe vesszük, hogy az előre megadott f
 
 Legnagyobb generált modell mérete: 4000 elem
 
-[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/fifthMethodRun)
+[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/fifthMethodRunCorrect)
 
 **Elemenkénti modellnövesztés (nem helyes modellnövesztéssel)**
 
 A nem helyes modellnövesztés során nem vesszük figyelembe a generálás során a megadott feltételeket. 
 Legnagyobb generált modell mérete: 6000 elem
 
-[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/fifthMethodRunCorrect)
+[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/fifthMethodRun)
 
 **Generatív nyelvtannal történő modellnövesztés**
 
