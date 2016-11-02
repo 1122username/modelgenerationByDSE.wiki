@@ -10,13 +10,13 @@ A modellgenerálást öt különböző módszer segítségével végeztük. Az F
 5. Vasúti szakasz vége - RailwayEnd: Olyan vasúti elem, amelynek csak 1 szomszédja van. Az alap metamodellben nem található meg, csak az egyik modell generálása során használjuk. 
 
 
-![]()
-<img src="https://github.com/1122username/modelgenerationByDSE/blob/master/tdkBackgroundColor.png" data-canonical-src="https://github.com/1122username/modelgenerationByDSE/blob/master/tdkBackgroundColor.png" width="200" height="400" />
+![](https://github.com/1122username/modelgenerationByDSE/blob/master/tdkBackgroundColor.png)
+<img src="https://github.com/1122username/modelgenerationByDSE/blob/master/solutionsize100.png" data-canonical-src="https://github.com/1122username/modelgenerationByDSE/blob/master/solutionsize100.png" width="200"/>
 
 
 A modellgenerálás során a kezdeti kiinduló modellekből:
 A megoldások többségét a két régióba tartozó négy váltóval rendelkező modellből generáljuk. 
-![](https://github.com/1122username/modelgenerationByDSE/blob/master/solutionsize100.png =100x)
+![]( =100x)
 
 A megoldások maradék részét a két régióba tartozó két szegmensből és két RailwayEnd-ből generáljuk. 
 ![](https://github.com/1122username/modelgenerationByDSE/blob/master/initialModel1.png =100x)
