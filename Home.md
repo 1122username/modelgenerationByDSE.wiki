@@ -29,9 +29,11 @@ Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumba
 
 A generált modellek az alábbi linkeken érhetőek el (gml és .railway file-ként). Míg a mérési eredményeket az alábbi táblázatban láthatóak: 
 
-1. Komponens alapú növesztés
+1. **Komponens alapú növesztés**
 
-2. Elemenkénti modellnövesztés (helyes és nem helyes modellnövesztéssel)
+Legnagyobb generált modell mérete: 30 elem
+
+2. **Elemenkénti modellnövesztés (helyes és nem helyes modellnövesztéssel)**
 
 A helyes modellnövesztés során figyelembe vesszük, hogy az előre megadott feltételeknek megfeleljen a modell. Ezt különböző incquery minták bevezetésével oldjuk meg. 
 
@@ -41,16 +43,16 @@ A nem helyes modellnövesztés során nem vesszük figyelembe a generálás sor�
 
 Legnagyobb generált modell mérete: 6000 elem
 
-3. Generatív nyelvtannal történő modellnövesztés
+3. **Generatív nyelvtannal történő modellnövesztés**
 [mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/abstractGrow)
 
 Legnagyobb generált modell mérete: 30 elem
 
-4. Generatív nyelvtan helyettesítő objektumokkal
+4.** Generatív nyelvtan helyettesítő objektumokkal**
 
 Legnagyobb generált modell mérete: 4000 elem
 
-5. Szélső pontokon keresztül történő modellnövesztés 
+5. **Szélső pontokon keresztül történő modellnövesztés**
 [mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/extensionPointGrow)
 Legnagyobb generált modell mérete: 30 elem
 
