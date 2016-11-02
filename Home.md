@@ -14,10 +14,10 @@ A modellgenerálást öt különböző módszer segítségével végeztük. Az F
 
 A modellgenerálás során a kezdeti kiinduló modellekből:
 A megoldások többségét a két régióba tartozó négy váltóval rendelkező modellből generáljuk. 
-![](https://github.com/1122username/modelgenerationByDSE/blob/master/solutionsize100.png)
+![](https://github.com/1122username/modelgenerationByDSE/blob/master/solutionsize100.png =100x20)
 
 A megoldások maradék részét a két régióba tartozó két szegmensből és két RailwayEnd-ből generáljuk. 
-![](https://github.com/1122username/modelgenerationByDSE/blob/master/initialModel1.png)
+![](https://github.com/1122username/modelgenerationByDSE/blob/master/initialModel1.png =100x20)
 
 
 ## A generálási módszerek mérési eredményei 
