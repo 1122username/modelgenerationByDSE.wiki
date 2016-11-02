@@ -30,30 +30,42 @@ Az alábbi táblázat tartalmazza az egyes mérések eredményeit nanosecundumba
 A generált modellek az alábbi linkeken érhetőek el (gml és .railway file-ként). Míg a mérési eredményeket az alábbi táblázatban láthatóak: 
 
 **Komponens alapú növesztés**: 
+
 Legnagyobb generált modell mérete: 30 elem
+
 [mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/normalGrow)
 
 **Elemenkénti modellnövesztés (helyes modellnövesztéssel)**
+
 A helyes modellnövesztés során figyelembe vesszük, hogy az előre megadott feltételeknek megfeleljen a modell. Ezt különböző incquery minták bevezetésével oldjuk meg. 
 
 Legnagyobb generált modell mérete: 4000 elem
 
 **Elemenkénti modellnövesztés (nem helyes modellnövesztéssel)**
+
 A nem helyes modellnövesztés során nem vesszük figyelembe a generálás során a megadott feltételeket. 
 Legnagyobb generált modell mérete: 6000 elem
 
 **Generatív nyelvtannal történő modellnövesztés**
+
+Legnagyobb generált modell mérete: 30 elem
+
 [mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/abstractGrow)
 
-Legnagyobb generált modell mérete: 30 elem
 
-** Generatív nyelvtan helyettesítő objektumokkal**
-[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/abstractGrowWithNullEndpoint)
+
+**Generatív nyelvtan helyettesítő objektumokkal**
+
 Legnagyobb generált modell mérete: 4000 elem
 
+[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/abstractGrowWithNullEndpoint)
+
+
 **Szélső pontokon keresztül történő modellnövesztés**
-[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/extensionPointGrow)
+
 Legnagyobb generált modell mérete: 30 elem
+
+[mérési eredmények](https://github.com/1122username/modelgenerationByDSE/tree/master/extensionPointGrow)
 
 
  
